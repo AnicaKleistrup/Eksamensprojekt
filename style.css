@@ -1,0 +1,984 @@
+/* baggrund styling */
+body {
+    background-color: #f4efe4;
+}
+/*Typografi*/
+body {
+    font-family: 'Montserrat', sans-serif;
+}
+
+/* Header styling */
+header {
+  background-color: #5a4a42;
+  color: #f4efe4;
+  padding: 30px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top:0;
+  z-index: 1000;
+}
+
+/* Logo/navn styling */
+.Logo {
+  font-size: 1.5rem;
+  font-weight: 350;
+  margin-left: 80px;
+}
+
+/* Navigation links */
+nav a {
+  color: #f4efe4;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 1rem;
+}
+
+nav {
+  display: flex;
+  gap: 40px;
+}
+
+/* Dropdown container */
+.dropdown {
+  position: relative;
+  display: inline-block;
+}
+
+/* Dropdown Styling */
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: #F9F5F1;
+  min-width: 220px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  border-radius: 8px;
+  z-index: 1000;
+  left: 0;
+}
+/* Links i dropdown */
+.dropdown-content a {
+  color: black;
+  padding: 10px 0;
+  text-decoration: none;
+  display: flex;
+  justify-content: center;
+  font-weight: 400;
+  text-align: center;
+  width: 100%;
+  }
+
+.dropdown-content a:hover {
+  background-color: #eee;
+}
+
+/* Vis dropdown ved hover */
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+.Logo h1 {
+    margin: 0;
+}
+/*Tekst+Billede*/
+.hero {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 20px;
+    padding: 20px;
+
+}
+/*Overskrift*/
+.hero-text h1 {
+    color: #242421;
+    font-size: 64px;
+    margin: 0 0 30px 40px;
+    font-weight: 400;
+    Border-bottom: 2px solid #242421;
+    padding-bottom: 8px;
+}
+
+/*Citat*/
+.hero-text h2 {
+    color: #242421;
+    font-size: 25px;
+    margin: 10px 0 35px 40px;
+    font-weight: 500;
+    font-style: italic;
+}
+
+/*Brødtekst*/
+.hero-text p {
+    color: #242421;
+    font-size: 20px;
+    margin: 15px 0 0 40px;
+    font-weight: 400;
+}
+
+/*Underskrift png*/
+.underskrift-image img {
+    max-width: 300px;
+    height: auto;
+    margin: 20px auto 0 auto;
+    display: block;
+}
+
+/* Billede af mig */
+.hero-image img {
+    width: 100%;
+    max-width: 480px;
+    height: auto;
+    border-radius: 35px;
+    display: block;
+    margin: 0 auto;
+}
+
+/*Contentbox øverst*/
+.hero-box {
+  max-width: 1350px;        
+  border: 2px solid #e7dfd5;
+  border-radius: 35px;
+  padding: 30px;
+  margin: 30px auto;      
+  background-color: #e7dfd5;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+
+/* Contentbox nederst */
+.content-box {
+  max-width: 1350px;
+  border: 2px solid #e7dfd5;
+  border-radius: 35px;
+  padding: 30px;
+  margin: 30px auto;
+  background-color: #e7dfd5;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+  }
+
+  /* Alt indhold inde i container */
+  .content {
+  max-width: 1150px;
+  margin: 0 auto;
+  }
+
+  /*Overskrift*/
+  .content-box h1{  
+  color: #242421;
+  font-size: 3rem;
+  font-weight: 400;
+ }
+  /*Brødtekst*/
+  .content-box p {
+  font-size: 18px; 
+  line-height: 1.6;
+  }
+
+  /*Læs mere om mine projekter- knap */
+  .content-box a {
+  display: inline-block;
+    padding: 14px 32px;          
+    background-color: #5a4a42;   
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 30px;         
+    font-weight: 500;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1); 
+    transition: all 0.3s ease;  
+  }
+  .content-box a:hover {
+    background-color: #242421; 
+    box-shadow: 0 6px 14px rgba(0,0,0,0.15);
+  }
+  /*Footer styling*/
+  .site-footer {
+    width: 100%;
+    margin: 0px auto;
+    padding: 60px 0;
+    background-color: #242421;
+    text-align: center;
+    color: #ffffff;
+    font-size: 20px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+  }
+  /*Footer container*/
+.footer-container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  }
+  .footer-section {
+  text-align: left;
+}
+
+/* Genveje/Kontakt */
+.footer-title {
+  font-size: 30px;
+  margin-bottom: 10px;
+  font-weight: 400;
+}
+
+.footer-links,
+.footer-contact {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.footer-links li,
+.footer-contact li {
+  margin-bottom: 6px;
+}
+.footer-links a {
+  color: #ffffff;
+  text-decoration: none;
+}
+.footer-links a:hover {
+  text-decoration: underline;
+}
+
+/* Mit navn */
+.footer-center {
+  margin-top: 140px; 
+  text-align: center;
+  font-size: 17px;
+  line-height: 1.6;
+}
+/*Projekter - Overskrift*/
+.projekter-overskrift {
+  grid-column: 1 / -1; 
+  text-align: center;
+  font-size: 48px;
+  font-weight: 400;
+  margin-bottom: 40px;
+  color: #242421;
+}
+
+/*Placering af billeder*/
+.projekt-billeder {
+  grid-column: 1 / -1;   
+  display: flex;         
+  justify-content: center;
+  gap: 40px;           
+  margin-top: 20px;
+}
+
+/* Billede af plakat */
+.projekt-billeder a img {
+  width: 100%;
+  max-width: 550px;    
+  aspect-ratio: 1 / 1;   
+  object-fit: cover;   
+  border-radius: 25px; 
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+/*Billede af StudieboligOdense*/
+.projekt-billeder a img:hover {
+  transform: scale(1.03);
+}
+
+
+/* Projektkort */
+.projekt-kort {
+  text-align: center;
+  max-width: 550px;
+}
+
+/* Overskrift under hvert billede */
+.projekt-kort h2 {
+  margin-top: 15px;
+  font-size: 24px;
+  font-weight: 500;
+  color: #242421;
+}
+
+/* Tekst under overskriften */
+.projekt-kort p {
+  margin-top: 8px;
+  font-size: 16px;
+  color: #4a4a47;
+  line-height: 1.4;
+}
+.projekt-billeder {
+  flex-wrap: wrap;
+  row-gap: 40px;
+}
+/*Læs mere knapper*/
+.projekt-knap {
+  display: inline-block;
+  padding: 14px 32px;
+  background-color: #5a4a42;
+  color: #ffffff;
+  text-decoration: none;
+  border-radius: 30px;
+  font-weight: 500;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: all 0.3s ease;
+}
+.projekt-knap:hover {
+  background-color: #242421;
+  transform: translateY(-2px);
+}
+
+/* Projekt 1 - Container-boks */
+.projekt1-box {
+  max-width: 1350px;
+  margin: 30px auto;
+  padding: 30px;
+  background-color: #e7dfd5;
+  border: 2px solid #e7dfd5;
+  border-radius: 35px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+.projekt1-container {
+  display: grid;
+  grid-template-columns: 0.6fr 0.8fr;
+  gap: 40px;
+  align-items: start;
+}
+
+.projekt1-venstre {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  max-width: 550px;
+}
+
+/* Billede af plakat */
+.projekt1-billede img {
+  width: 100%;
+  max-width: 500px;
+  height: auto;
+  border-radius: 35px;
+  object-fit: cover;
+  display: block;
+}
+
+
+/* Tekst placering */
+.projekt1-tekst {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  max-width: 650px;
+}
+
+/* Overskrift */
+.projekt1-overskrift {
+  font-size: 55px;
+  font-weight: 400;
+  color: #242421;
+  margin-bottom: 6px;
+}
+
+/* Underoverskrift */
+.projekt1-underoverskrift {
+  font-size: 21px;
+  font-weight: 300;
+  color: #242421;
+  margin-bottom: 6px;
+}
+
+/*Introduktion overskrift*/
+.projekt1-introduktion {
+  font-size: 38px;
+  font-weight: 300;
+  color: #242421;
+  margin-bottom: 5px;
+}
+
+/* Brødtekst */
+.projekt1-brodtekst {
+  font-size: 21px;
+  line-height: 1.6;
+  color: #4a4a47;
+  max-width: 600px;
+}
+
+/* Udfordringer overksift */
+.projekt1-udfordringer {
+  font-size: 38px;
+  font-weight: 300;
+  color: #242421;
+  margin-bottom: 5px;
+}
+.projekt1-udfordringer + .projekt1-brodtekst {
+  margin-top: 0;
+}
+/* Målet overskift*/
+.projekt1-målet {
+  font-size: 38px;
+  font-weight: 300;
+  color: #242421;
+  margin-bottom: 1px;
+}
+/*Mål bulletpoint*/
+.projekt1-målpoints {
+ margin-bottom: 40px;
+}
+/* Løsning overskrift*/
+.projekt1-loesning {
+  font-size: 38px;
+  font-weight: 300;
+  color: #242421;
+  margin-top: 72px;
+  margin-bottom: 5px;
+}
+/* Billeder af flyer */
+.projekt1flyer1 img,
+.projekt1flyer2 img {
+  width: 100%;
+  height: 450px;
+  object-fit: cover;
+  border-radius: 35px;
+  display: block;
+}
+
+/* Billeder af flyer - wrapper */
+.projekt1-flyer-wrapper {
+  display: flex;
+  gap: 20px;
+}
+/*Designvalg placering*/ 
+.projekt1-container {
+  margin-top: 40px;
+}
+.projekt1-styletile img {
+  width: 100%;
+  max-width: 700px; 
+  border-radius: 8px; 
+  display: block;
+}
+/* Fagligt udbytte sektion */
+.projekt1-fagligt {
+  margin-top: 40px;
+}
+
+/* Projekt 2 - Container-boks */
+.projekt2-box {
+  max-width: 1350px;
+  margin: 30px auto;
+  padding: 30px;
+  background-color: #e7dfd5;
+  border: 2px solid #e7dfd5;
+  border-radius: 35px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+/* Grid layout */
+.projekt2-container {
+  display: grid;
+  grid-template-columns: 0.6fr 0.8fr;
+  gap: 40px;
+  align-items: start;
+  margin-top: 40px;
+}
+
+/* Venstre kolonne */
+.projekt2-venstre {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  max-width: 550px;
+}
+
+/* Billeder i venstre side */
+.OdenseForside img,
+.projekt2-billede img {
+  width: 100%;
+  max-width: 500px;
+  height: auto;
+  border-radius: 35px;
+  object-fit: cover;
+  display: block;
+}
+
+/* Tekst i højre kolonne */
+.projekt2-tekst {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  max-width: 650px;
+}
+
+/* Overskrift */
+.projekt2-overskrift {
+  font-size: 55px;
+  font-weight: 400;
+  color: #242421;
+  margin-bottom: 6px;
+}
+
+/* Underoverskrift */
+.projekt2-underoverskrift {
+  font-size: 21px;
+  font-weight: 300;
+  color: #242421;
+  margin-bottom: 6px;
+}
+
+/* Sektionstitler */
+.projekt2-introduktion,
+.projekt2-udfordringer,
+.projekt2-målet,
+.projekt2-loesning {
+  font-size: 38px;
+  font-weight: 300;
+  color: #242421;
+  margin-bottom: 5px;
+}
+
+/* Brødtekst */
+.projekt2-brodtekst {
+  font-size: 21px;
+  line-height: 1.6;
+  color: #4a4a47;
+  max-width: 600px;
+}
+.projekt2-udfordringer + .projekt2-brodtekst {
+  margin-top: 0;
+}
+
+/* Bulletpoints */
+.projekt2-målpoints {
+  margin-bottom: 40px;
+}
+
+/* Løsning overskrift spacing */
+.projekt2-loesning {
+  margin-top: 72px;
+}
+
+/* Før/efter billeder */
+.projekt2flyer1 img,
+.projekt2flyer2 img {
+  width: 100%;
+  height: 450px;
+  object-fit: cover;
+  border-radius: 35px;
+  display: block;
+}
+
+/* Wrapper til billeder */
+.projekt2-flyer-wrapper {
+  display: flex;
+  gap: 20px;
+}
+
+/* Styletile */
+.projekt2-styletile img {
+  width: 100%;
+  max-width: 700px;
+  border-radius: 8px;
+  display: block;
+}
+
+/* Fagligt udbytte */
+.projekt2-fagligt {
+  margin-top: 40px;
+}
+
+/*Projekt 3*/ 
+
+/* Projekt 3 - Container-boks */
+.projekt3-box {
+  max-width: 1350px;
+  margin: 30px auto;
+  padding: 30px;
+  background-color: #e7dfd5;
+  border: 2px solid #e7dfd5;
+  border-radius: 35px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+/* Grid layout */
+.projekt3-container {
+  display: grid;
+  grid-template-columns: 0.6fr 0.8fr;
+  gap: 40px;
+  align-items: start;
+  margin-top: 40px;
+}
+
+/* Venstre kolonne */
+.projekt3-venstre {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  max-width: 550px;
+}
+
+/* Billede i venstre side */
+.projekt3-billede img {
+  width: 100%;
+  max-width: 500px;
+  height: auto;
+  border-radius: 35px;
+  object-fit: cover;
+  display: block;
+}
+
+/* Tekst placering */
+.projekt3-tekst {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  max-width: 650px;
+}
+
+/* Projekt 3 - Container */
+.projekt3-box {
+  max-width: 1350px;
+  margin: 30px auto;
+  padding: 30px;
+  background-color: #e7dfd5;
+  border-radius: 35px;
+}
+
+/* Grid layout til alle sektioner */
+.projekt3-container {
+  display: grid;
+  grid-template-columns: 0.6fr 0.8fr;
+  gap: 30px;
+  margin-top: 30px;
+}
+
+/* Venstre kolonne */
+.projekt3-venstre {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Højre kolonne */
+.projekt3-tekst {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+/* Billede i toppen */
+.projekt3-billede img {
+  width: 100%;
+  max-width: 500px;
+  height: auto;
+  border-radius: 35px;
+  object-fit: cover;
+  display: block;
+}
+/* Arbejdsbillede */
+.projekt3-loesning-billede img {
+  width: 100%;
+  max-width: 500px;
+  height: auto;
+  border-radius: 35px;
+  object-fit: cover;
+  display: block;
+  margin-top: 10px;
+}
+/* Overskrift */
+.projekt3-overskrift {
+  font-size: 55px;
+  font-weight: 400;
+  color: #242421;
+  margin-bottom: 10px;
+}
+/* Underoverskrift */
+.projekt3-underoverskrift {
+  font-size: 21px;
+  font-weight: 300;
+  color: #242421;
+  margin-bottom: 12px;
+}
+/* Introduktion overskrift */
+.projekt3-introduktion {
+  font-size: 38px;
+  font-weight: 300;
+  color: #242421;
+  margin-bottom: 8px;
+}
+/* Udfordringer overskrift */
+.projekt3-udfordringer {
+  font-size: 38px;
+  font-weight: 300;
+  color: #242421;
+  margin-bottom: 8px;
+}
+/* Brødtekst */
+.projekt3-brodtekst {
+  font-size: 21px;
+  line-height: 1.6;
+  color: #4a4a47;
+  max-width: 600px;
+  margin-bottom: 15px;
+}
+/* Målet overskrift */
+.projekt3-målet {
+  font-size: 38px;
+  font-weight: 300;
+  color: #242421;
+  margin-bottom: 8px;
+}
+/* Bulletpoints */
+.projekt3-målpoints {
+  margin-bottom: 25px;
+}
+/* Målet var at skabe + bulletpoints */
+.projekt3-målet,
+.projekt3-målpoints {
+  margin-top: 70px;
+}
+/* Løsning overskrift */
+.projekt3-loesning {
+  font-size: 38px;
+  font-weight: 300;
+  color: #242421;
+  margin-top: 1px;
+  margin-bottom: 8px;
+}
+/* Fagligt udbytte */
+.projekt3-fagligt {
+  margin-top: 30px;
+}
+
+/* Projekt 4 */
+
+/* Container-boks */
+.projekt4-box {
+  max-width: 1350px;
+  margin: 30px auto;
+  padding: 30px;
+  background-color: #e7dfd5;
+  border-radius: 35px;
+}
+
+/* Grid layout */
+.projekt4-container {
+  display: grid;
+  grid-template-columns: 0.6fr 0.8fr;
+  gap: 10px; 
+  margin-top: 30px;
+}
+
+/* Venstre kolonne */
+.projekt4-venstre {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+/* Højre kolonne */
+.projekt4-tekst {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+/* Topbillede */
+.projekt4-billede img {
+  width: 100%;
+  max-width: 900px;
+  height: auto;
+  border-radius: 35px;
+  object-fit: cover;
+  display: block;
+}
+
+/* Arbejdsbillede */
+.projekt4-loesning-billede img {
+  width: 100%;
+  max-width: 500px;
+  height: auto;
+  border-radius: 35px;
+  object-fit: cover;
+  display: block;
+  margin-top: 10px;
+}
+
+/* Overskrift */
+.projekt4-overskrift {
+  font-size: 55px;
+  font-weight: 400;
+  color: #242421;
+  margin-bottom: 2px;
+}
+
+/* Underoverskrift */
+.projekt4-underoverskrift {
+  font-size: 21px;
+  font-weight: 300;
+  color: #242421;
+  margin-bottom: 4px;
+}
+
+/* Introduktion overskrift */
+.projekt4-introduktion {
+  font-size: 38px;
+  font-weight: 300;
+  color: #242421;
+  margin-bottom: 2px;
+}
+
+/* Udfordringer overskrift */
+.projekt4-udfordringer {
+  font-size: 38px;
+  font-weight: 300;
+  color: #242421;
+  margin-bottom: 2px;
+}
+
+/* Brødtekst */
+.projekt4-brodtekst {
+  font-size: 21px;
+  line-height: 1.6;
+  color: #4a4a47;
+  max-width: 600px;
+  margin-bottom: 8px;
+}
+
+/* Målet overskrift */
+.projekt4-målet {
+  font-size: 38px;
+  font-weight: 300;
+  color: #242421;
+  margin-top: 70px;
+  margin-bottom: 0px;
+}
+
+/* Bulletpoints */
+.projekt4-målpoints {
+  margin: 0;
+  padding-left: 20px;
+  margin-bottom: 10px;
+}
+
+/* Løsning overskrift */
+.projekt4-loesning {
+  font-size: 38px;
+  font-weight: 300;
+  color: #242421;
+  margin-top: 1px;
+  margin-bottom: 2px;
+}
+
+/* Fagligt udbytte */
+.projekt4-fagligt {
+  margin-top: 10px;
+}
+
+/*Om mig side*/
+
+/*Om mig - knap*/
+.button {
+    display: inline-block;
+    padding: 12px 28px;
+    background-color: #5a4a42;
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: 500;
+    margin-top: 20px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: all 0.3s ease;
+}
+/* Hover */
+.button:hover {
+    background-color: #242421;
+    box-shadow: 0 6px 14px rgba(0,0,0,0.15);
+}
+/* Placering af knappen */
+.hero-text .button {
+    display: block;
+    margin: 25px auto 0;
+    width: fit-content;
+}
+/*Billede af mig*/
+.hero-image img {
+    width: 800px; 
+    border-radius: 20px;
+}
+
+/* Kontakt side */
+
+/* Kontakt boks */
+.kontakt-box {
+    max-width: 1350px;
+    margin: 40px auto;
+    padding: 40px;
+    background-color: #e7dfd5;
+    border-radius: 20px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+/* Overskrift */
+.kontakt-content h1 {
+    font-size: 42px;
+    font-weight: 600;
+    color: #242421;
+    margin-bottom: 10px;
+}
+
+/* Underoverskrift */
+.kontakt-content h2 {
+    font-size: 22px;
+    font-weight: 400;
+    color: #5a4a42;
+    margin-bottom: 30px;
+}
+
+/* Kontaktinformation – grid layout */
+.kontakt-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr; 
+    gap: 40px;
+    width: 50%;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+/* Kontakt sektion overskrift */
+.kontakt-section h3 {
+    font-size: 20px;
+    font-weight: 500;
+    color: #242421;
+    margin-bottom: 10px;
+}
+
+/* Kontakt sektion tekst */
+.kontakt-section p {
+    font-size: 18px;
+    color: #5a4a42;
+}
+
+/* kontaktinfo */
+.kontakt-tekst {
+    font-size: 18px;
+    color: #242421;
+    text-align: left;
+    margin-bottom: 10px;
+}
+
+.Logo {
+  color: #f4efe4;
+  text-decoration: none;
+}
+
+
+
+
+
+
+
+
+
